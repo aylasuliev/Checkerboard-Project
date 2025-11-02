@@ -1,0 +1,30 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #ffffff;
+}
+
+.checkerboard {
+  display: flex;
+  flex-direction: column;
+  border: 2px solid black;
+}
+
+.row {
+  display: flex;
+}
+
+.black, .white {
+  width: 100px;
+  height: 100px;
+}
+
+.black {
+  background-color: black;
+}
+
+.white {
+  background-color: white;
+}
